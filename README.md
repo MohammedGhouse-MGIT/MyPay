@@ -48,11 +48,10 @@ Example image path: `docs/images/payment-screen.png`
 
 Document the technologies used by the project:
 
-- **App:** [framework or platform]
-- **Backend:** [language and framework, if applicable]
-- **Database:** [database, if applicable]
-- **Payments:** [authorized UPI provider or integration, if applicable]
-
+- **App:** Android Studio
+- **Backend:** java,nodejs,python
+- **Database:** oracle database
+- **Payments:** for upi payments and netbanking
 ## Getting started
 
 Add the project-specific setup steps here. A helpful quick-start guide should include:
